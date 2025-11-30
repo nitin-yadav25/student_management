@@ -1,0 +1,8 @@
+<h2>Delete Student?</h2>
+
+<p>Are you sure you want to delete {{ student.name }}?</p>
+
+<form method="post">
+    {% csrf_token %}
+    <button type="submit">Yes, Delete</button>
+</form>

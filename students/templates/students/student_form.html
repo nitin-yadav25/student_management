@@ -1,0 +1,10 @@
+<h1>Add / Edit Student</h1>
+
+<form method="post">
+    {% csrf_token %}
+    Name: <input type="text" name="name" value="{{ student.name }}"><br><br>
+    Email: <input type="email" name="email" value="{{ student.email }}"><br><br>
+    Course: <input type="text" name="course" value="{{ student.course }}"><br><br>
+
+    <button type="submit">Save</button>
+</form>
